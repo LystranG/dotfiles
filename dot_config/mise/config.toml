@@ -39,6 +39,7 @@ uv = "latest"
 shellcheck = "latest"
 jq = "latest"
 opencode = "latest"
+hurl = "latest"
 
 [tools.node]
 version = "lts"
