@@ -41,6 +41,8 @@ jq = "latest"
 opencode = "latest"
 hurl = "latest"
 yt-dlp = "latest"
+age = "latest"
+sops = "latest"
 
 [tools.node]
 version = "lts"
