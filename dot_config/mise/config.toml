@@ -40,6 +40,7 @@ shellcheck = "latest"
 jq = "latest"
 opencode = "latest"
 hurl = "latest"
+yt-dlp = "latest"
 
 [tools.node]
 version = "lts"
