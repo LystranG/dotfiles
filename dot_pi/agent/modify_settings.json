@@ -2,7 +2,6 @@
 {{- $packages := fromJson `[
   "npm:pi-mcp-adapter",
   "npm:pi-web-access",
-  "npm:pi-subagents",
   "npm:@juicesharp/rpiv-todo",
   "npm:context-mode",
   "npm:pi-codex-tools",
