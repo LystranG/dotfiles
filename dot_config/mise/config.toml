@@ -30,6 +30,7 @@ mvnd = "1.0.5"
 "npm:markdownlint-cli" = "latest"
 "npm:ajv-cli" = "latest"
 "npm:repomix" = "latest"
+"npm:pi-web-access" = "latest"
 "pypi:serena-agent" = "latest"
 "pypi:graphifyy" = { version = "latest", extras = "mcp,watch,sql,chinese"}
 "go:golang.org/x/tools/gopls" = "latest"
