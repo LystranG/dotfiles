@@ -1,0 +1,4 @@
+worktree-path = "~/programming/worktree"
+
+[commit.generation]
+command = "pi -p --no-session --no-tools --thinking off --model magpie/auto/gpt-6.1-terra"
