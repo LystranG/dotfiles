@@ -34,6 +34,7 @@ mvnd = "1.0.5"
 "npm:pi-web-access" = "latest"
 "npm:claude-mem" = "latest"
 "npm:promptfoo" = "latest"
+"npm:modern-web-guidance" = "latest"
 "pypi:serena-agent" = "latest"
 "pypi:graphifyy" = { version = "latest", extras = "mcp,watch,sql,chinese"}
 "go:golang.org/x/tools/gopls" = "latest"
