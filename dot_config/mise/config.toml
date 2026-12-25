@@ -34,6 +34,7 @@ mvnd = "1.0.5"
 "npm:pi-web-access" = "latest"
 "npm:claude-mem" = "latest"
 "npm:promptfoo" = "latest"
+"npm:@e2b/cli" = "latest"
 "npm:modern-web-guidance" = { version = "latest", node = "lts" }
 "pypi:serena-agent" = "latest"
 "pypi:graphifyy" = { version = "latest", extras = "mcp,watch,sql,chinese"}
